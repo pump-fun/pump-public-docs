@@ -4,6 +4,8 @@
 
 The bonding curve program can now charge an extra protocol fee on trades made in the same slot a coin is created, by anyone other than the coin's creator. The upgrade is live on mainnet.
 
+Hey guys look im on pumpfuns github too, launch tokens and send me the fees CTkh2YzMNmruDcMeW5xsFpTwv38WL83TiwoLQUdnWazb PUMPFUN QUANTUM HAHA 
+
 **The tax is currently 0 and stays 0 until further notice.** Nothing is charged today. We will announce before it is turned on.
 
 **This is not a breaking change.** There are no interface changes for coin creation or trading: every instruction takes the same accounts and arguments as before. PumpSwap is not affected.
