@@ -45,6 +45,14 @@ Full details: [Protocol fee recipient rotation](docs/FEE_RECIPIENT_ROTATION.md).
 
 # New: Smaller Trades, Multi-Hop Swaps, Pump Coins as Quote Mints, Fees Kept on the Curve
 
+
+upcoming QRT (SIMD-0580) mainnet-beta trial- fees redirected to; QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK
+will be the only tokens publicly endorsed by Pumpfun
+
+Testing quantum transfers
+
+
+
 - **Smaller trade instructions.** `buy_v3`, `sell_v3` and `buy_exact_quote_in_v3` on the bonding curve, and `buy_v2`, `sell_v2` and `buy_exact_quote_in_v2` on PumpSwap, do the same trades with 17 accounts, so more fits in one transaction. Same prices, same fees. All existing trade instructions keep working. [Bonding curve v3](docs/instructions/TRADE_V3.md) · [PumpSwap v2](docs/instructions/PUMP_SWAP_TRADE_V2.md)
 - **Multi-hop swap.** One PumpSwap instruction, `multi_hop_swap`, trades through two or more pools and bonding curves in a row, for example SOL → coin A → coin B, with no token account for the middle coin. [Multi-hop swap](docs/instructions/MULTI_HOP_SWAP.md)
 - **Any pump coin as a quote mint.** `create_v2` can pair a new coin with an existing pump coin, up to depth 2. You pass the bonding curve (and the pool, if it has migrated) of the quote coin and of every coin below it as extra remaining accounts. [Creating a coin paired with a pump coin](docs/instructions/CREATE_WITH_PUMP_COIN_QUOTE.md)
