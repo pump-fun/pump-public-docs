@@ -2,7 +2,7 @@
 
 ## How to optimize buy / sell CU limit?
 
-Each buy / sell instruction used CUs depend on all the inputs of the instruction:
+The compute units used by each buy / sell instruction depend on all the inputs of the instruction:
 
 - `user` pubkey, through the `associated_user` PDA bump seed derivation.
 - `mint` pubkey, through the `bonding_curve`, `associated_bonding_curve`, `associated_user` PDA bump seed derivation.
