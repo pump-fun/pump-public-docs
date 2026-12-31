@@ -40,7 +40,7 @@ All accounts till bonding-curve-v2 and pool-v2 remain the same, no change needed
 - These 2 new accounts should be added AFTER the pool-v2 account for both buys and sells for coins that graduate from bonding curve.
 - Even if the coin is not a bonding curve coin, the 2 new accounts are necessary to be added.
 - Buy instructions should have 26 accounts for non cashback coins.
-- Buy instructions should have 27 accounts non cashback coins
+- Buy instructions should have 27 accounts for cashback coins.
 - Sell instructions should have 24 accounts for non cashback coins.
 - Sell instructions should have 26 accounts for cashback coins.
 
